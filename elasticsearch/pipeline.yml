@@ -79,11 +79,12 @@ resource_types:
 - name: slack-notification
   source:
     repository: cfcommunity/slack-notification-resource
+    tag: latest
   type: registry-image
   # registry-image (pure Go) instead of docker-image: the
   # docker-image type's nested dockerd fails on kernel 7.0 hosts without
   # legacy iptables (no 'nft' binary + legacy iptables in its rootfs).
-  tag: latest
+
 resources:
 - icon: github
   name: containerfiles
