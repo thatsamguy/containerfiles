@@ -98,9 +98,11 @@ jobs:
     put: thatsamguy-registry-amd64
 resource_types:
 - name: slack-alert
-  type: docker-image
+  type: registry-image
+
   source:
     repository: arbourd/concourse-slack-alert-resource
+  tag: latest
 resources:
 - icon: github
   name: containerfiles
